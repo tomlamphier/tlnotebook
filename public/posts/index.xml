@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Blog on Martial Arts Notebook</title>
-		<link>http://localhost:1313/tlnotebook/posts/</link>
+		<link>https://tomlamphier.github.io/tlnotebook/posts/</link>
 		<description>Recent content in Blog on Martial Arts Notebook</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -10,21 +10,28 @@
 		
 		
 		
-			<lastBuildDate>Mon, 22 Feb 2021 16:16:12 -0500</lastBuildDate>
+			<lastBuildDate>Sun, 15 Nov 2026 23:14:48 -0500</lastBuildDate>
 		
-			<atom:link href="http://localhost:1313/tlnotebook/posts/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://tomlamphier.github.io/tlnotebook/posts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Notebook Reorganization</title>
+				<link>https://tomlamphier.github.io/tlnotebook/posts/post11-15-26/</link>
+				<pubDate>Sun, 15 Nov 2026 23:14:48 -0500</pubDate>
+				<guid>https://tomlamphier.github.io/tlnotebook/posts/post11-15-26/</guid>
+				<description>&lt;h2 id=&#34;reorganization&#34;&gt;Reorganization&lt;a class=&#34;anchor&#34; href=&#34;#reorganization&#34;&gt;#&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;Somehow my notebook got disorganized, and I found it hard to add new material. This week, I did&#xA;a big cleanup. One change worth noting is that I added&#xA;a section &amp;ldquo;In Progress&amp;rdquo; for things that I am currently&#xA;working on.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Feb-22-2012 Post</title>
-				<link>http://localhost:1313/tlnotebook/posts/feb222021/</link>
+				<link>https://tomlamphier.github.io/tlnotebook/posts/feb222021/</link>
 				<pubDate>Mon, 22 Feb 2021 16:16:12 -0500</pubDate>
-				<guid>http://localhost:1313/tlnotebook/posts/feb222021/</guid>
+				<guid>https://tomlamphier.github.io/tlnotebook/posts/feb222021/</guid>
 				<description>Notes from today&amp;rsquo;s afternoon zoom class.</description>
 			</item>
 			<item>
 				<title>New Notebook</title>
-				<link>http://localhost:1313/tlnotebook/posts/new-notebook/</link>
+				<link>https://tomlamphier.github.io/tlnotebook/posts/new-notebook/</link>
 				<pubDate>Sun, 27 Sep 2020 18:43:55 -0400</pubDate>
-				<guid>http://localhost:1313/tlnotebook/posts/new-notebook/</guid>
+				<guid>https://tomlamphier.github.io/tlnotebook/posts/new-notebook/</guid>
 				<description>Wow - new notebook at last!</description>
 			</item>
 	</channel>

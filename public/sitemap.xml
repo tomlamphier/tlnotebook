@@ -2,160 +2,150 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/tlnotebook/docs/hapkido/techniques/cross-hands/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---hapkido/cross-hands/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/basics/kicks/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/in-progress/jion/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/techniques/nikios/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---hapkido/knife-defense-1to10/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/hapkido/drills/open-hand/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---krj/nikios/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/techniques/shuto1-3/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---krj/shuto1-3/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/techniques/shuto4-6/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---krj/shuto4-6/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/techniques/shuto7-10/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---krj/shuto7-10/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/basics/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---krj/empi1-3/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/techniques/empi1-3/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/fundamental4/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/hapkido/forms/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/in-progress/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/forms/fundamental4/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---krj/sweeps/osoto-gari/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/hapkido/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---krj/palm/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/sweeps/osoto-gari/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/basic4/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/techniques/palm/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---krj/empis4-6/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/hapkido/drills/partially-closed/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/advanced4/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/basics/strikes/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---krj/empis7-10/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/forms/basic4/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/white-belt-blocking1-4/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/techniques/empis4-6/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/tonto-1/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/forms/advanced4/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---krj/tai-sabaki/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/techniques/empis7-10/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---krj/drills/arnis-strikes/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/forms/white-belt-blocking1-4/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---hapkido/cane/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/forms/tonto-1/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---hapkido/advanced-kick-one-steps/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/hapkido/drills/closed/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---krj/quick-releases/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/techniques/tai-sabaki/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---krj/drills/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/hapkido/techniques/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/drills/arnis-strikes/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---krj/drills/floorwork/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/hapkido/techniques/cane/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---krj/knee-techniques/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/hapkido/techniques/advanced-kick-one-steps/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---hapkido/</loc>
+    <lastmod>2026-09-13T22:21:02-04:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/techniques/quick-releases/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/miscellaneous/glossary/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/drills/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---krj/sweeps/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/hapkido/drills/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---krj/drills/tes/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/basics/kicks/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---krj/sanuces/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/hapkido/drills/sword1step/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/miscellaneous/todo/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/drills/floorwork/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---krj/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/techniques/knee-techniques/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/han-su/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/basics/blocks/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/miscellaneous/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/forms/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/heian-shodan/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/glossary/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/hiean-nidan/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/sweeps/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/heian-sandan/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/drills/tes/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/heian-yondon/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/techniques/sanuces/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/heian-godon/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/todo/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/teki1/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/teki2/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/techniques/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/teki3/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/hapkido/forms/han-su/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/jujitsu-form1/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/forms/heian-shodan/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/ten-sho/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/forms/hiean-nidan/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/sipsu/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/forms/heian-sandan/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---krj/sweeps/de-ashi-harai/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/forms/heian-yondon/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---krj/sweeps/okuri-ashi-harai/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/forms/heian-godon/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/paucumchi/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/forms/teki1/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/ba-sai/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/forms/teki2/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/dagger1/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/forms/teki3/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/dagger2/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/forms/jujitsu-form1/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/joong-bong/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/forms/ten-sho/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/ropestick/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/krj/forms/sipsu/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/cane/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/sweeps/de-ashi-harai/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/hap-ki-1/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/sweeps/okuri-ashi-harai/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/hap-ki-2/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/hapkido/forms/paucumchi/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/sword/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/hapkido/forms/ba-sai/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/hapkido-and-krj-forms/middle-stick/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/hapkido/forms/dagger1/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/posts/</loc>
+    <lastmod>2026-11-15T23:14:48-05:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/hapkido/forms/dagger2/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/posts/post11-15-26/</loc>
+    <lastmod>2026-11-15T23:14:48-05:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/hapkido/forms/joong-bong/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/</loc>
+    <lastmod>2026-11-15T23:14:48-05:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/hapkido/forms/ropestick/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/</loc>
+    <lastmod>2026-09-13T22:21:02-04:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/hapkido/forms/cane/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/docs/techniques---hapkido/floor/</loc>
+    <lastmod>2026-09-13T22:21:02-04:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/hapkido/forms/hap-ki-1/</loc>
-  </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/hapkido/forms/hap-ki-2/</loc>
-  </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/hapkido/forms/sword/</loc>
-  </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/hapkido/forms/middle-stick/</loc>
-  </url><url>
-    <loc>http://localhost:1313/tlnotebook/posts/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/posts/feb222021/</loc>
     <lastmod>2021-02-22T16:16:12-05:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/posts/feb222021/</loc>
-    <lastmod>2021-02-22T16:16:12-05:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tlnotebook/</loc>
-    <lastmod>2021-02-22T16:16:12-05:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tlnotebook/posts/new-notebook/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/posts/new-notebook/</loc>
     <lastmod>2020-09-27T18:43:55-04:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/categories/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/categories/</loc>
   </url><url>
-    <loc>http://localhost:1313/tlnotebook/docs/</loc>
-  </url><url>
-    <loc>http://localhost:1313/tlnotebook/tags/</loc>
+    <loc>https://tomlamphier.github.io/tlnotebook/tags/</loc>
   </url>
 </urlset>
